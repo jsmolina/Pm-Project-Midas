@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "name": "project_midas.zip",
+  "items": ["Project Midas.sh", "project_midas"],
+  "items_opt": [],
+  "attr": {
+    "title": "Project Midas",
+    "porter": ["local"],
+    "desc": "Project Midas is a work-in-progress R36s port of GE, built from the N64 decompilation.. Lightweight 640x480 defaults.",
+    "inst": "Copy your own US NTSC big-endian GE ROM to project_midas/data/ge007.ntsc-final.z64. Requires GLIBC 2.35+, SDL2 and OpenGL ES 3.0.",
+    "genres": ["fps"],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64"],
+    "min_glibc": "2.35"
+  }
+}
